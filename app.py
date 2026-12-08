@@ -21,8 +21,7 @@ st.set_page_config(
 )
 sns.set_theme(style="whitegrid")
 
-# El CSV debe estar en la misma carpeta que app.py y con este nombre EXACTO
-# (Streamlit Community Cloud distingue mayúsculas de minúsculas).
+
 DATA_PATH = Path(__file__).parent / "WA_Fn-UseC_-HR-Employee-Attrition.csv"
 
 ORDEN_ESTADO = ["Se quedó", "Se fue"]
