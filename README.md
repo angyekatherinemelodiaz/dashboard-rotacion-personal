@@ -1,10 +1,10 @@
 # ¿Quiénes se van? Un dashboard para entender la rotación de personal
 
-[![Abrir en Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://PEGA-AQUI-TU-LINK.streamlit.app)
+[![Abrir en Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)][(https://dashboard-rotacion-personal-hvtblrew4spbkmcqy3752g.streamlit.app/)]
 
 > Convertí mi análisis de datos de la Tarea 3 en un tablero que cualquiera puede explorar con unos clics, aunque nunca haya estudiado estadística.
 
-### 👉 [Pruébalo aquí: https://PEGA-AQUI-TU-LINK.streamlit.app](https://PEGA-AQUI-TU-LINK.streamlit.app)
+### 👉 [Pruébalo aquí](https://dashboard-rotacion-personal-hvtblrew4spbkmcqy3752g.streamlit.app/)
 
 ![Vista general del dashboard](captura_dashboard.png)
 
@@ -71,9 +71,6 @@ Si la terminal dice que no reconoce `streamlit`, prueba con `python -m streamlit
 └── README.md                               # este documento
 ```
 
-## Transparencia sobre el uso de IA
-
-Usé inteligencia artificial como apoyo para generar el código base y revisar la redacción. Cada uso, lo que acepté, lo que cambié y lo que aprendí quedó documentado en mi notebook de la Tarea 4.
 
 ## Autora
 
